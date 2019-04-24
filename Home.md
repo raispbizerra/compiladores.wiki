@@ -5,50 +5,85 @@ A proposta desse projeto é construir um compilador com base em uma [linguagem](
  previamente escolhida.
 
 # Linguagem
-A linguagem utilizada para a construção desse projeto é **Python3**, uma linguagem de programação de alto nível, interpretada, de script, imperativa, orientada a objetos, funcional, de tipagem dinâmica e forte. Como requisitado, apresentaremos definições da sintaxe como: 
+A linguagem utilizada para a construção desse projeto é **Python3**, uma linguagem de programação de alto nível, interpretada, de script, imperativa, orientada a objetos, funcional, de tipagem dinâmica e forte. Como requisitado, apresentaremos [definições](https://github.com/raispbizerra/compiladores/wiki#definições) da sintaxe como: 
+* [Tipos de dados](https://github.com/raispbizerra/compiladores/wiki#tipos-de-dados);
 * [Atribuição](https://github.com/raispbizerra/compiladores/wiki#atribuição);
 * [Operadores aritméticos](https://github.com/raispbizerra/compiladores/wiki#operadores-aritméticos);
-* [Operadores relacionais e lógicos](https://github.com/raispbizerra/compiladores/wiki#operadores-lógicos);
-* [Estruturas condicionais (if, elif, else)](https://github.com/raispbizerra/compiladores/wiki#estruturas-condicionais);
-* [Estruturas de repetição (for, while)](https://github.com/raispbizerra/compiladores/wiki#estruturas-de-repetição);
-* [Métodos](https://github.com/raispbizerra/compiladores/wiki#métodos);
+* [Operadores relacionais e lógicos](https://github.com/raispbizerra/compiladores/wiki#operadores-relacionais-e-lógicos);
+* [Estruturas condicionais](https://github.com/raispbizerra/compiladores/wiki#estruturas-condicionais);
+* [Estruturas de repetição](https://github.com/raispbizerra/compiladores/wiki#estruturas-de-repetição);
+* [Métodos](https://github.com/raispbizerra/compiladores/wiki#métodos).
 
 ## Definições
+### Tipos de dados
 
+```python
+1                    # int
+1.2 ou 1. ou .1      # float
+'python' ou "python" # str
+[1, 2, 3]            # list
+(1, 2, 3)            # tuple
+{'key' : value}      # dict
+```
 ### Atribuição
-### Operadores aritméticos;
-### Operadores relacionais e lógicos;
-### Estruturas condicionais (if, elif, else);
-### Estruturas de repetição (for, while);
-### Métodos.
+```python
+a = 1                   # Atribuição de valor a uma variável
+a, b, c = 1, '2', -3.75 # Atribuição de valores a várias variáveis
+```
+### Operadores aritméticos
+```python
+a = 1 + 2   # Soma
+b = 1 - 2   # Subtração
+c = 1 * 2   # Multiplicação
+d = 1 / 2   # Divisão
+e = 1 ** 2  # Potenciação
+f = 1 // 2  # Divisão inteira
+g = 1 % 2   # Resto
+```
+### Operadores relacionais e lógicos
+```python
+a  == b  # Igualdade
+a  != b  # Diferença
+a  >  b  # Maior que
+a  <  b  # Menor que
+a  >= b  # Maior ou igual
+a  <= b  # Menor ou igual
+a  or b  # Ou
+a and b  # E
+not   a  # Negação
+```
+### Estruturas condicionais
+```python
+if a > b:      # Se
+   print("Do this if a > b")
+elif a == b:   # Senão se
+   print("Do this if a == b")
+else:          # Senão
+   print("Do this if a < b")
+```
+### Estruturas de repetição
+```python
+nums = [1, 2, 3, 4, 5]
 
-## Funções
-```python
-   def a():
-```
-## Tipos
-```python
-   Object
-   Number
-   Array
-   Object
-```
+# for
+for n in nums:
+   print(n)
 
-## Desvios Condicionáis
-```python
-if
-elif
-else
-var = 'verdade' if True else 'mentira' # Ternario
-```
-## Iteradores
-```python
-array = [1, 2, 3]
-for item in array:
-    print(item)
-finally:
-    print("Done")
-b = [x for x in a if x > 3]
-```
+for i, n in enumerate(nums):
+   print(i, n)
 
-## Orientação à Objeto
+for i in range(len(nums)):
+   print(nums[i])
+
+# while
+i = 0
+while i < len(nums):
+   print(num[i])
+   i = i + 1
+```
+### Métodos
+```python
+def method(arg1, arg2): # Definição de método
+   print("TO-DO")
+   return
+```
