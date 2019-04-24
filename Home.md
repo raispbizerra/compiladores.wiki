@@ -1,11 +1,8 @@
 # Introdução
 > _Um compilador é um programa de sistema que traduz um programa descrito em uma linguagem de alto nível para um programa equivalente em código de máquina para um processador. Em geral, um compilador não produz diretamente o código de máquina mas sim um programa em linguagem simbólica (assembly) semanticamente equivalente ao programa em linguagem de alto nível. O programa em linguagem simbólica é então traduzido para o programa em linguagem de máquina através de montadores._
 
-A proposta desse projeto é construir um compilador com base em uma [linguagem](https://github.com/raispbizerra/compiladores/wiki#linguagem)
- previamente escolhida.
-
 # Linguagem
-A linguagem utilizada para a construção desse projeto é **Python3**, uma linguagem de programação de alto nível, interpretada, de script, imperativa, orientada a objetos, funcional, de tipagem dinâmica e forte. Como requisitado, apresentaremos [definições](https://github.com/raispbizerra/compiladores/wiki#definições) da sintaxe como: 
+A linguagem utilizada para a construção desse [projeto](https://github.com/raispbizerra/compiladores/wiki#projeto) é **Python3**, uma linguagem de programação de alto nível, interpretada, de script, imperativa, orientada a objetos, funcional, de tipagem dinâmica e forte. Como requisitado, apresentaremos [definições](https://github.com/raispbizerra/compiladores/wiki#definições) da sintaxe como: 
 * [Tipos de dados](https://github.com/raispbizerra/compiladores/wiki#tipos-de-dados);
 * [Atribuição](https://github.com/raispbizerra/compiladores/wiki#atribuição);
 * [Operadores aritméticos](https://github.com/raispbizerra/compiladores/wiki#operadores-aritméticos);
@@ -87,3 +84,19 @@ def method(arg1, arg2): # Definição de método
    print("TO-DO")
    return
 ```
+
+# Projeto
+A proposta desse projeto é construir um compilador com base na [linguagem](https://github.com/raispbizerra/compiladores/wiki#linguagem) previamente escolhida. O [projeto](https://github.com/cet058/2019.1/wiki#detalhes-do-projeto) se subdividirá em 3 partes:
+1. [Análisador Léxico](https://github.com/raispbizerra/compiladores/wiki#analisador-léxico)
+2. [Análisador Sintático](https://github.com/raispbizerra/compiladores/wiki#analisador-sintático)
+3. [Análisador Semântico](https://github.com/raispbizerra/compiladores/wiki#analisador-semântico)
+
+## Analisador Léxico
+Conforme descrito na [_Wiki_](https://github.com/cet058/2019.1/wiki#analisador-l%C3%A9xico-entrega-2404) do da disciplina, o nosso [arquivo flex](https://github.com/raispbizerra/compiladores/blob/rai/parte1/src/flex.l) define os lexemas e extrai os tokens de um [arquivo de entrada](https://github.com/raispbizerra/compiladores/blob/rai/parte1/experimentos/in2.py) _".py"_.
+
+## Analisador Sintático
+TO-DO
+
+## Analisador Semântico
+TO-DO
+
