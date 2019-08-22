@@ -94,9 +94,8 @@ A proposta desse projeto é construir um compilador com base na [linguagem](http
 ## Analisador Léxico
 Conforme descrito na [_Wiki_](https://github.com/cet058/2019.1/wiki#analisador-l%C3%A9xico-entrega-2404) do da disciplina, o nosso [arquivo flex](https://github.com/raispbizerra/compiladores/blob/rai/parte1/src/flex.l) define os lexemas e extrai os tokens de um [arquivo de entrada](https://github.com/raispbizerra/compiladores/blob/rai/parte1/experimentos/in2.py) _".py"_.
 
-## Analisador Sintático
-TO-DO
-
+## Analisador Sintático - Flex
+O analisador sintático que realiza a tarefa de ler o código procurando ver se o mesmo se encontra escrito segundo as regras definidas da linguagem.
 ## Analisador Semântico
 TO-DO
 
