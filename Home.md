@@ -121,7 +121,12 @@ Essa analise, gera uma estrutura de dados, normalmente uma árvore, que captura 
 3+5*8
 ```
 ```
-# Exemplo de TOKENS
+<Integer , 3 > 
+<Mathematical operator , + > 
+<Integer , 5 > 
+<Mathematical operator , * > 
+<Integer , 8 >
+
 ```
 ```
 [exp[3][+][factor[5][*][8]
